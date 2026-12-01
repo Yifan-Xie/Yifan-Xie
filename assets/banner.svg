@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/>
+      <stop offset="0.55" stop-color="#203a43"/>
+      <stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4fd1c5"/>
+      <stop offset="1" stop-color="#63b3ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.5">
+    <path d="M0 200 C 250 150, 450 250, 700 190 S 1050 140, 1200 180"/>
+    <path d="M0 225 C 300 180, 500 270, 760 215 S 1080 170, 1200 205"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.08">
+    <circle cx="1010" cy="70" r="3"/><circle cx="1060" cy="100" r="3"/><circle cx="1110" cy="62" r="3"/>
+    <circle cx="1040" cy="140" r="3"/><circle cx="1120" cy="125" r="3"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.08" stroke-width="1">
+    <line x1="1010" y1="70" x2="1060" y2="100"/><line x1="1060" y1="100" x2="1110" y2="62"/>
+    <line x1="1060" y1="100" x2="1040" y2="140"/><line x1="1060" y1="100" x2="1120" y2="125"/>
+  </g>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="80" y="112" font-size="54" font-weight="700" fill="#ffffff">Yifan Xie</text>
+    <rect x="82" y="132" width="64" height="4" rx="2" fill="url(#accent)"/>
+    <text x="80" y="176" font-size="24" fill="#e2e8f0">Embodied AI Engineer</text>
+    <text x="80" y="210" font-size="18" fill="#a0aec0">Agents that let robots understand and act in the real world</text>
+  </g>
+</svg>
