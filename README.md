@@ -53,12 +53,6 @@ Before embodied agents, I worked across the full robotics stack:
   <img src="https://img.shields.io/badge/Digital_Twin-2c5364?style=flat-square" />
 </p>
 
-### 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yifan-Xie&hide_border=true&bg_color=0f2027&color=e2e8f0&line=4fd1c5&point=ffffff&area=true&area_color=4fd1c5&radius=8" width="100%" alt="Contribution Graph" />
-</p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Yifan-Xie&color=2c5364&style=flat-square&label=Profile+Views" />
 </p>
